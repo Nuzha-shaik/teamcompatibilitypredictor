@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Recommended Team</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="result-container">
+
+    <h1>AI Team Recommendation System</h1>
+
+    <h2>Project: {{ project_name }}</h2>
+
+    <h3>Department: {{ department }}</h3>
+
+    <h3>Overall Team Success: {{ success }}%</h3>
+
+    <hr>
+
+    <h2>Recommended Employees</h2>
+
+    {{ table|safe }}
+
+    <br><br>
+
+    <a href="/">← Recommend Another Team</a>
+
+</div>
+
+</body>
+</html>

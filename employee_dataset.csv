@@ -1,0 +1,1001 @@
+EmployeeID,EmployeeName,Department,Python,Java,SQL,MachineLearning,Communication,Leadership,ProblemSolving,Experience,Availability
+1001,Deepa Kumar,DevOps,1,2,9,2,6,10,1,8,Yes
+1002,Sai Singh,DevOps,2,4,2,9,7,1,10,1,No
+1003,Meghana Sharma,DevOps,1,4,1,9,3,5,7,2,Yes
+1004,Meghana Rao,Full Stack,2,10,10,4,6,2,9,1,Yes
+1005,Naveen Patel,QA,9,7,6,8,10,8,6,4,Yes
+1006,Sneha Patel,Data Science,10,5,9,8,6,8,5,9,No
+1007,Anjali Babu,DevOps,3,6,3,8,7,1,2,8,Yes
+1008,Deepa Verma,Cloud,10,8,10,8,2,2,5,7,Yes
+1009,Sai Sharma,Frontend,10,8,5,7,6,1,8,5,Yes
+1010,Anjali Naidu,AI,4,5,3,4,7,7,8,1,Yes
+1011,Pooja Babu,Frontend,3,7,9,5,7,6,7,3,Yes
+1012,Sneha Kumar,Backend,4,1,8,10,3,5,5,0,Yes
+1013,Sandeep Verma,Cloud,3,9,10,1,8,9,7,6,Yes
+1014,Anjali Naidu,DevOps,1,4,2,4,8,3,2,5,Yes
+1015,Anjali Sharma,Full Stack,9,2,6,10,1,2,4,9,Yes
+1016,Nisha Verma,Cloud,8,2,2,8,8,8,8,4,Yes
+1017,Anjali Verma,Frontend,8,3,9,1,4,9,6,2,Yes
+1018,Rahul Babu,Frontend,2,5,9,6,3,6,4,8,Yes
+1019,Divya Verma,Backend,10,4,4,7,4,4,9,7,Yes
+1020,Rahul Sharma,Frontend,8,5,4,10,6,8,6,5,Yes
+1021,Anjali Patel,QA,4,6,4,8,10,10,1,7,No
+1022,Varun Reddy,Data Science,7,4,8,3,7,6,2,6,Yes
+1023,Sai Kumar,Full Stack,3,1,3,10,8,3,10,9,No
+1024,Varun Kumar,Full Stack,1,1,2,9,3,7,4,3,Yes
+1025,Kiran Rao,Backend,10,6,5,9,7,3,1,5,No
+1026,Meghana Babu,DevOps,9,3,9,3,9,9,1,7,Yes
+1027,Naveen Sharma,Full Stack,3,3,8,10,2,9,1,5,Yes
+1028,Divya Babu,QA,2,9,1,4,4,5,1,1,Yes
+1029,Sandeep Sharma,Data Science,8,6,10,9,10,9,4,4,Yes
+1030,Sandeep Naidu,Backend,9,5,9,4,8,3,7,1,Yes
+1031,Deepa Reddy,Backend,7,2,4,5,2,3,6,2,Yes
+1032,Arjun Naidu,Backend,2,7,8,3,4,3,7,8,Yes
+1033,Vijay Patel,Cloud,6,2,6,1,6,9,8,7,Yes
+1034,Pooja Verma,Frontend,9,2,2,4,2,2,5,4,Yes
+1035,Sneha Rao,Full Stack,7,5,7,3,9,9,10,7,Yes
+1036,Sai Rao,AI,3,7,2,5,1,2,5,1,Yes
+1037,Akhil Reddy,Frontend,2,8,1,6,9,7,5,9,Yes
+1038,Divya Patel,Data Science,3,5,1,3,4,5,5,8,Yes
+1039,Rohit Naidu,Full Stack,5,6,1,5,1,1,1,8,Yes
+1040,Kiran Babu,QA,4,8,2,7,8,9,7,8,Yes
+1041,Kiran Patel,Cloud,4,3,7,6,1,3,1,1,Yes
+1042,Nisha Singh,Full Stack,1,2,7,9,5,10,4,4,Yes
+1043,Sneha Kumar,Frontend,8,1,5,6,6,9,6,3,Yes
+1044,Rohit Patel,Cloud,3,1,6,7,2,8,5,8,Yes
+1045,Akhil Babu,AI,2,5,2,3,7,10,1,6,Yes
+1046,Rohit Patel,Data Science,10,9,3,10,7,6,8,2,Yes
+1047,Naveen Kumar,AI,9,7,9,3,9,9,10,0,No
+1048,Meghana Patel,Data Science,1,1,3,6,2,7,8,8,Yes
+1049,Rahul Babu,Backend,8,5,1,8,2,9,9,1,Yes
+1050,Sai Naidu,Frontend,2,5,4,4,4,8,8,6,Yes
+1051,Rohit Sharma,Backend,2,10,3,6,5,5,10,9,Yes
+1052,Harsha Sharma,QA,5,2,4,8,5,9,5,7,Yes
+1053,Anjali Babu,Backend,5,2,8,1,5,8,2,8,No
+1054,Keerthi Rao,DevOps,4,4,2,10,2,3,9,4,No
+1055,Arjun Gupta,Frontend,2,6,4,8,8,7,1,2,Yes
+1056,Harsha Naidu,DevOps,5,3,7,6,7,6,2,5,Yes
+1057,Deepa Singh,Data Science,4,1,5,5,6,2,7,6,No
+1058,Meghana Reddy,Cloud,7,5,1,5,2,1,5,10,No
+1059,Akhil Rao,DevOps,9,6,4,6,7,1,7,8,Yes
+1060,Sai Sharma,DevOps,8,10,3,5,8,1,9,2,Yes
+1061,Vijay Verma,Frontend,5,5,5,7,4,5,8,8,Yes
+1062,Anjali Kumar,Full Stack,2,4,9,8,9,4,8,5,No
+1063,Keerthi Singh,Full Stack,9,4,4,2,3,6,9,1,Yes
+1064,Varun Rao,Backend,1,7,7,7,9,4,7,4,Yes
+1065,Priya Naidu,Frontend,10,6,3,9,9,4,2,4,No
+1066,Pooja Singh,QA,7,5,1,3,1,7,8,9,Yes
+1067,Sai Singh,QA,8,4,2,4,3,3,9,10,Yes
+1068,Keerthi Reddy,AI,1,3,4,10,1,5,3,10,Yes
+1069,Vijay Reddy,Data Science,2,5,9,10,4,7,5,3,Yes
+1070,Rahul Sharma,Frontend,8,5,6,4,8,9,4,8,Yes
+1071,Vijay Rao,AI,1,4,8,7,2,5,4,10,Yes
+1072,Varun Patel,QA,1,6,7,6,7,4,1,4,Yes
+1073,Divya Reddy,Backend,8,4,5,4,4,8,4,4,Yes
+1074,Rohit Reddy,QA,10,3,4,8,7,1,10,2,No
+1075,Priya Patel,AI,10,3,7,1,1,3,7,7,No
+1076,Deepa Reddy,Data Science,3,6,4,3,9,8,1,4,Yes
+1077,Pooja Verma,Cloud,8,3,2,1,2,5,2,5,Yes
+1078,Anjali Babu,Backend,7,6,5,7,2,1,8,3,Yes
+1079,Keerthi Patel,Cloud,6,8,1,7,4,7,1,6,Yes
+1080,Sai Sharma,Frontend,4,2,10,6,6,5,6,9,Yes
+1081,Deepa Rao,Frontend,1,10,2,1,4,2,8,7,No
+1082,Pooja Rao,DevOps,8,3,8,3,1,5,3,9,Yes
+1083,Deepa Naidu,Cloud,10,2,9,4,7,3,4,6,Yes
+1084,Priya Naidu,Cloud,3,7,2,2,5,10,2,3,Yes
+1085,Harsha Naidu,Full Stack,4,3,7,8,10,4,9,10,Yes
+1086,Rohit Rao,Frontend,10,5,6,5,5,4,8,3,Yes
+1087,Akhil Kumar,Frontend,10,4,6,2,7,5,4,8,Yes
+1088,Anjali Naidu,AI,2,1,8,4,8,6,1,4,Yes
+1089,Priya Patel,Backend,2,6,9,3,8,10,5,10,No
+1090,Anjali Gupta,Cloud,4,1,6,6,3,1,4,4,Yes
+1091,Kiran Sharma,Cloud,7,6,3,10,5,2,4,0,Yes
+1092,Sandeep Naidu,Data Science,7,2,7,9,3,9,2,10,Yes
+1093,Nisha Singh,Frontend,5,7,1,5,10,6,7,6,Yes
+1094,Varun Patel,DevOps,7,4,1,7,3,7,2,1,Yes
+1095,Varun Naidu,Full Stack,3,1,1,9,3,7,2,9,Yes
+1096,Varun Babu,Full Stack,3,6,5,3,9,3,2,1,Yes
+1097,Kiran Rao,Full Stack,1,8,6,1,10,7,2,9,Yes
+1098,Sneha Patel,DevOps,10,4,8,3,10,4,1,6,No
+1099,Sneha Singh,Cloud,2,3,4,4,1,9,1,10,No
+1100,Anjali Singh,QA,9,5,7,5,10,4,7,6,Yes
+1101,Keerthi Babu,QA,3,1,1,10,8,8,4,7,Yes
+1102,Keerthi Kumar,QA,7,2,2,3,6,7,6,1,No
+1103,Divya Babu,AI,1,3,2,6,9,2,1,8,No
+1104,Arjun Sharma,Data Science,10,2,4,3,8,5,3,10,Yes
+1105,Akhil Reddy,Cloud,10,5,3,6,10,5,8,2,Yes
+1106,Harsha Patel,Frontend,10,9,4,6,6,1,4,2,Yes
+1107,Nisha Verma,DevOps,3,5,2,9,1,6,8,8,Yes
+1108,Anjali Rao,DevOps,6,5,7,6,10,3,6,5,Yes
+1109,Keerthi Patel,Full Stack,10,1,5,9,5,5,10,10,No
+1110,Rahul Sharma,Backend,3,5,10,7,7,9,6,0,Yes
+1111,Akhil Gupta,AI,1,1,1,10,6,5,2,8,Yes
+1112,Akhil Singh,Frontend,10,3,4,6,10,8,3,2,Yes
+1113,Akhil Kumar,QA,2,2,3,5,7,5,1,0,Yes
+1114,Sandeep Verma,QA,10,9,8,4,3,1,1,0,Yes
+1115,Pooja Kumar,Backend,3,1,2,1,10,9,4,2,Yes
+1116,Divya Gupta,DevOps,10,3,9,5,2,5,1,7,Yes
+1117,Rahul Singh,DevOps,8,2,8,3,4,2,5,3,Yes
+1118,Anjali Verma,Frontend,1,5,9,7,9,5,5,10,No
+1119,Kiran Reddy,AI,3,5,4,4,3,6,4,6,Yes
+1120,Akhil Singh,QA,8,9,1,1,7,4,10,4,Yes
+1121,Pooja Gupta,Data Science,10,3,3,1,1,2,2,9,No
+1122,Varun Kumar,AI,1,1,3,1,2,1,2,9,Yes
+1123,Kiran Babu,Data Science,7,2,4,4,4,2,1,0,No
+1124,Sai Rao,QA,2,3,2,4,5,6,6,6,Yes
+1125,Varun Rao,Frontend,1,6,6,10,9,8,5,9,Yes
+1126,Vijay Sharma,DevOps,9,2,6,8,1,9,10,3,Yes
+1127,Sai Gupta,Frontend,3,7,1,9,4,5,1,0,Yes
+1128,Anjali Naidu,Full Stack,8,10,6,9,5,10,3,4,No
+1129,Akhil Naidu,Full Stack,2,2,8,9,2,6,6,1,Yes
+1130,Pooja Reddy,DevOps,1,6,4,5,5,7,9,8,Yes
+1131,Akhil Naidu,Full Stack,9,10,10,1,6,10,6,8,Yes
+1132,Keerthi Babu,Cloud,3,8,8,5,10,4,3,5,Yes
+1133,Akhil Babu,Backend,5,5,10,3,3,4,6,9,Yes
+1134,Sneha Patel,Cloud,4,5,2,3,2,4,7,2,No
+1135,Rohit Rao,DevOps,5,4,2,2,5,4,7,7,Yes
+1136,Pooja Singh,Backend,9,5,8,1,3,5,10,6,Yes
+1137,Akhil Singh,DevOps,4,10,4,3,2,8,7,5,Yes
+1138,Anjali Singh,Backend,7,3,5,7,8,8,1,9,No
+1139,Divya Kumar,Cloud,1,7,8,2,1,5,9,3,Yes
+1140,Kiran Babu,Cloud,2,10,8,9,4,8,9,0,Yes
+1141,Varun Babu,Cloud,7,8,4,3,7,9,2,9,Yes
+1142,Priya Rao,Frontend,7,7,1,1,2,7,7,10,Yes
+1143,Varun Gupta,Frontend,2,4,5,7,9,4,7,7,Yes
+1144,Arjun Reddy,Backend,8,9,4,3,6,7,8,4,Yes
+1145,Arjun Naidu,Cloud,4,5,7,5,7,3,8,0,No
+1146,Nisha Verma,Backend,5,6,8,8,7,10,2,10,No
+1147,Arjun Rao,DevOps,1,2,10,6,3,9,6,10,Yes
+1148,Rahul Patel,Data Science,5,5,10,2,10,3,4,2,Yes
+1149,Varun Kumar,Backend,7,9,3,10,10,2,9,10,No
+1150,Kiran Naidu,Backend,9,2,8,2,9,2,5,6,Yes
+1151,Arjun Naidu,QA,9,1,8,8,3,8,4,7,Yes
+1152,Naveen Sharma,Full Stack,6,8,10,8,5,8,6,6,Yes
+1153,Sai Kumar,Cloud,1,1,10,1,6,2,9,7,Yes
+1154,Arjun Sharma,Backend,7,3,6,2,6,6,8,8,Yes
+1155,Kiran Rao,DevOps,6,7,5,9,1,5,5,5,No
+1156,Pooja Verma,Frontend,9,6,4,8,2,6,4,5,Yes
+1157,Arjun Gupta,Data Science,1,7,9,7,9,10,1,6,Yes
+1158,Rahul Sharma,Backend,8,10,1,9,9,10,7,9,Yes
+1159,Naveen Reddy,Backend,1,8,3,2,3,1,7,1,No
+1160,Rahul Verma,Full Stack,5,9,5,5,3,7,1,5,Yes
+1161,Meghana Gupta,AI,8,10,9,1,2,7,10,6,Yes
+1162,Rahul Singh,Full Stack,8,7,9,2,2,8,4,2,Yes
+1163,Vijay Sharma,AI,2,2,4,2,3,8,1,4,Yes
+1164,Akhil Naidu,Full Stack,1,6,3,2,5,9,8,7,Yes
+1165,Nisha Sharma,AI,1,1,1,10,2,7,5,4,Yes
+1166,Sneha Naidu,AI,6,6,10,8,8,3,3,1,Yes
+1167,Sneha Singh,QA,7,8,5,10,6,5,5,0,Yes
+1168,Naveen Verma,AI,3,10,5,10,7,4,7,6,Yes
+1169,Naveen Patel,QA,5,1,6,5,5,7,3,9,No
+1170,Priya Rao,Full Stack,10,3,5,9,8,6,9,1,Yes
+1171,Harsha Singh,Backend,4,5,10,1,7,8,4,4,Yes
+1172,Rahul Singh,QA,9,2,9,6,2,4,7,9,Yes
+1173,Nisha Babu,Cloud,8,9,10,4,4,4,4,1,Yes
+1174,Rohit Verma,Cloud,7,9,3,4,1,8,6,1,Yes
+1175,Keerthi Reddy,Full Stack,6,10,1,6,5,9,10,0,Yes
+1176,Kiran Gupta,QA,10,10,4,5,5,7,2,7,Yes
+1177,Naveen Kumar,Frontend,1,6,4,3,7,2,1,0,Yes
+1178,Varun Naidu,QA,2,10,7,2,2,5,6,9,Yes
+1179,Sai Babu,DevOps,3,8,3,6,4,4,3,0,No
+1180,Varun Sharma,AI,1,5,9,8,1,2,3,5,Yes
+1181,Kiran Rao,QA,2,8,6,6,5,7,2,5,Yes
+1182,Sneha Naidu,Backend,3,1,8,4,1,3,4,1,No
+1183,Varun Kumar,QA,2,7,1,2,8,6,6,3,Yes
+1184,Varun Kumar,Cloud,4,1,3,8,9,3,8,2,Yes
+1185,Vijay Patel,Full Stack,1,5,10,5,6,3,5,7,Yes
+1186,Keerthi Naidu,Data Science,3,9,1,4,9,8,5,1,Yes
+1187,Kiran Verma,DevOps,5,4,4,2,7,5,7,2,Yes
+1188,Rohit Kumar,AI,8,9,6,9,3,8,1,8,Yes
+1189,Varun Singh,AI,7,4,5,10,3,3,3,8,Yes
+1190,Sneha Patel,Data Science,2,10,8,5,3,4,3,9,Yes
+1191,Kiran Gupta,Frontend,4,1,2,9,7,1,9,5,Yes
+1192,Harsha Reddy,AI,7,8,3,5,4,3,10,5,Yes
+1193,Varun Gupta,AI,6,9,8,9,2,2,6,3,No
+1194,Deepa Singh,AI,5,2,8,8,9,1,9,8,Yes
+1195,Akhil Reddy,Backend,10,3,3,2,5,5,9,0,Yes
+1196,Kiran Rao,AI,10,10,8,9,4,8,2,5,No
+1197,Sneha Sharma,Frontend,2,8,8,10,9,5,2,1,Yes
+1198,Arjun Babu,Backend,4,3,10,8,7,3,1,10,Yes
+1199,Vijay Gupta,AI,7,1,6,6,7,4,6,6,No
+1200,Meghana Verma,DevOps,9,1,6,9,3,6,4,6,Yes
+1201,Rahul Verma,Data Science,9,3,2,6,7,4,9,10,Yes
+1202,Arjun Singh,DevOps,8,1,1,1,10,5,10,4,Yes
+1203,Priya Gupta,Data Science,5,2,9,1,7,4,1,4,Yes
+1204,Varun Kumar,Data Science,1,10,9,5,2,8,10,8,No
+1205,Keerthi Reddy,Full Stack,5,7,10,5,5,4,2,8,Yes
+1206,Keerthi Gupta,Backend,7,4,9,6,8,9,5,9,Yes
+1207,Rohit Sharma,Backend,6,4,4,9,9,7,10,6,Yes
+1208,Varun Kumar,Backend,6,9,6,8,5,5,4,4,Yes
+1209,Rahul Kumar,Data Science,10,6,8,1,9,7,8,5,Yes
+1210,Anjali Babu,Backend,3,7,6,6,3,4,10,9,No
+1211,Divya Reddy,QA,5,3,7,2,1,7,9,9,Yes
+1212,Pooja Gupta,Full Stack,7,5,10,10,2,7,8,7,Yes
+1213,Varun Rao,Cloud,7,9,9,10,7,6,1,7,Yes
+1214,Rohit Kumar,Frontend,3,7,10,7,10,4,2,5,Yes
+1215,Naveen Patel,Cloud,4,7,1,1,1,5,10,7,Yes
+1216,Sandeep Rao,DevOps,9,9,7,7,8,6,1,9,Yes
+1217,Keerthi Sharma,Data Science,9,4,2,7,6,9,7,10,Yes
+1218,Meghana Kumar,Backend,7,8,7,8,10,10,6,8,Yes
+1219,Sai Kumar,Cloud,6,6,2,5,9,3,2,10,No
+1220,Deepa Babu,DevOps,3,9,5,9,4,9,4,6,Yes
+1221,Meghana Gupta,Data Science,6,10,1,7,1,1,5,8,Yes
+1222,Rohit Singh,Data Science,10,1,1,4,3,8,9,9,Yes
+1223,Sandeep Babu,Full Stack,10,4,7,10,2,3,3,8,Yes
+1224,Anjali Sharma,Data Science,2,3,9,8,8,10,7,0,Yes
+1225,Meghana Verma,Full Stack,4,6,5,3,1,5,2,9,Yes
+1226,Kiran Naidu,DevOps,1,1,4,7,10,1,8,0,Yes
+1227,Akhil Patel,AI,3,10,3,6,1,8,5,6,Yes
+1228,Harsha Reddy,Backend,7,10,4,7,5,7,8,0,Yes
+1229,Akhil Reddy,Full Stack,3,6,7,3,1,5,7,8,Yes
+1230,Deepa Babu,DevOps,6,7,2,2,7,6,9,3,Yes
+1231,Keerthi Rao,Cloud,4,7,1,5,1,6,3,3,Yes
+1232,Sai Patel,Frontend,9,3,9,8,8,4,3,5,Yes
+1233,Pooja Singh,Backend,5,8,9,4,4,8,3,4,Yes
+1234,Keerthi Gupta,Cloud,9,4,7,10,9,4,3,1,Yes
+1235,Sai Babu,Frontend,7,1,10,3,5,1,7,1,Yes
+1236,Akhil Verma,Backend,2,2,9,6,9,5,4,1,Yes
+1237,Sai Patel,Frontend,3,7,5,6,7,8,3,4,Yes
+1238,Varun Verma,DevOps,1,8,4,7,6,2,3,4,Yes
+1239,Naveen Patel,AI,7,1,10,3,7,4,5,2,Yes
+1240,Priya Babu,Frontend,3,10,4,10,8,9,5,6,Yes
+1241,Meghana Verma,AI,2,5,1,10,10,1,4,10,Yes
+1242,Deepa Patel,Cloud,2,7,7,10,4,5,9,1,Yes
+1243,Vijay Naidu,Cloud,9,8,9,1,4,7,9,2,Yes
+1244,Kiran Sharma,Frontend,3,9,3,4,9,5,4,0,Yes
+1245,Varun Singh,Data Science,4,5,3,3,8,8,4,3,Yes
+1246,Keerthi Kumar,Cloud,5,3,3,10,10,4,6,10,No
+1247,Sandeep Singh,Full Stack,3,10,8,7,4,2,5,0,Yes
+1248,Kiran Sharma,AI,5,5,4,2,5,8,2,2,Yes
+1249,Keerthi Gupta,Cloud,5,3,9,2,1,1,8,7,Yes
+1250,Deepa Gupta,Frontend,2,8,7,8,4,9,6,0,Yes
+1251,Sai Rao,Frontend,4,2,3,1,1,7,3,4,Yes
+1252,Divya Kumar,Data Science,5,10,6,7,3,6,6,3,Yes
+1253,Sandeep Verma,Frontend,4,1,1,2,10,7,1,3,Yes
+1254,Harsha Kumar,Frontend,10,10,2,3,4,3,3,7,Yes
+1255,Pooja Reddy,AI,8,8,4,4,6,1,1,9,No
+1256,Divya Singh,Full Stack,5,2,1,9,7,6,2,7,Yes
+1257,Sneha Kumar,DevOps,5,1,8,10,6,10,4,7,Yes
+1258,Deepa Babu,QA,7,9,3,7,10,10,2,0,Yes
+1259,Deepa Gupta,Frontend,10,10,7,6,8,3,5,5,Yes
+1260,Rahul Patel,Backend,8,2,3,10,6,9,10,6,Yes
+1261,Akhil Gupta,QA,7,5,2,4,3,4,9,1,Yes
+1262,Nisha Reddy,Backend,9,5,8,4,9,8,4,8,Yes
+1263,Anjali Babu,Data Science,7,2,8,3,9,9,9,1,Yes
+1264,Divya Reddy,QA,7,9,3,4,10,8,2,2,Yes
+1265,Naveen Sharma,DevOps,4,1,6,1,1,10,4,7,Yes
+1266,Arjun Singh,Data Science,10,4,10,2,6,3,6,5,No
+1267,Rahul Rao,Data Science,4,6,9,9,6,8,1,9,Yes
+1268,Varun Babu,Cloud,10,2,1,4,5,6,4,7,Yes
+1269,Meghana Naidu,Data Science,1,8,2,2,5,3,3,8,No
+1270,Pooja Kumar,Frontend,9,5,8,1,1,6,3,7,Yes
+1271,Priya Sharma,Data Science,3,10,10,7,8,3,8,6,Yes
+1272,Naveen Babu,Data Science,6,6,9,4,5,3,10,9,Yes
+1273,Sneha Verma,QA,6,10,8,7,6,6,1,5,Yes
+1274,Deepa Patel,AI,4,8,10,1,3,3,5,6,Yes
+1275,Divya Rao,Cloud,10,10,9,10,3,1,9,1,No
+1276,Vijay Gupta,Data Science,6,5,4,3,2,5,6,5,Yes
+1277,Akhil Verma,DevOps,6,1,6,6,8,9,6,3,No
+1278,Varun Kumar,Full Stack,4,1,8,7,8,7,10,4,No
+1279,Meghana Reddy,Full Stack,5,5,5,10,9,6,2,3,Yes
+1280,Sai Gupta,Full Stack,5,10,6,8,6,7,2,7,Yes
+1281,Sneha Rao,Frontend,9,1,3,5,4,1,4,0,Yes
+1282,Kiran Gupta,Frontend,9,2,4,4,1,3,10,0,Yes
+1283,Meghana Verma,Full Stack,1,4,5,9,1,6,1,3,Yes
+1284,Rahul Naidu,DevOps,10,6,3,1,7,1,2,10,Yes
+1285,Harsha Gupta,DevOps,5,8,1,1,6,10,6,0,Yes
+1286,Deepa Kumar,Data Science,1,3,4,3,9,2,6,5,Yes
+1287,Sandeep Gupta,Full Stack,10,10,6,4,10,5,8,0,Yes
+1288,Rohit Babu,QA,9,5,6,9,9,5,3,4,Yes
+1289,Harsha Reddy,Cloud,3,4,7,2,1,10,3,1,Yes
+1290,Divya Patel,Full Stack,5,10,6,3,3,3,9,0,Yes
+1291,Akhil Naidu,QA,4,6,7,8,4,6,1,1,Yes
+1292,Rahul Reddy,DevOps,6,1,4,10,7,7,7,10,Yes
+1293,Akhil Sharma,Frontend,1,5,7,4,4,6,4,5,Yes
+1294,Nisha Rao,QA,4,10,3,8,5,3,5,4,Yes
+1295,Rahul Naidu,Backend,3,6,10,10,8,4,10,0,No
+1296,Kiran Verma,AI,8,3,7,3,5,1,2,2,No
+1297,Rahul Kumar,Frontend,3,9,6,2,3,8,7,1,Yes
+1298,Pooja Verma,AI,10,4,4,1,1,3,9,9,Yes
+1299,Vijay Reddy,AI,1,6,2,2,2,8,3,8,Yes
+1300,Sneha Patel,Full Stack,9,9,2,9,6,8,2,5,No
+1301,Akhil Reddy,Frontend,3,1,5,5,2,1,4,8,Yes
+1302,Sandeep Verma,Frontend,1,6,1,8,9,5,9,5,Yes
+1303,Nisha Singh,DevOps,6,9,7,7,3,7,7,6,No
+1304,Rahul Patel,Frontend,10,7,4,4,2,2,10,0,No
+1305,Priya Singh,Cloud,8,9,6,8,10,1,8,10,No
+1306,Divya Verma,DevOps,4,7,6,2,7,9,5,9,Yes
+1307,Deepa Reddy,Backend,10,5,5,8,6,9,10,7,Yes
+1308,Arjun Reddy,Cloud,9,4,9,3,6,4,3,2,No
+1309,Keerthi Kumar,AI,6,7,6,7,2,7,3,4,Yes
+1310,Varun Verma,Frontend,8,2,5,7,5,8,2,7,Yes
+1311,Sneha Babu,Full Stack,1,3,6,8,9,4,10,5,Yes
+1312,Pooja Rao,AI,9,4,1,10,5,1,10,2,Yes
+1313,Sandeep Rao,Cloud,5,4,5,8,2,9,8,1,Yes
+1314,Vijay Rao,Cloud,1,8,7,6,1,5,7,6,Yes
+1315,Nisha Verma,Backend,7,10,3,10,4,10,6,1,Yes
+1316,Deepa Reddy,Data Science,8,7,7,9,7,8,1,1,Yes
+1317,Keerthi Naidu,DevOps,7,8,3,2,8,7,8,2,Yes
+1318,Rahul Patel,Backend,7,9,1,5,9,6,7,7,Yes
+1319,Akhil Reddy,AI,2,8,2,4,10,8,1,10,Yes
+1320,Deepa Naidu,AI,9,7,10,3,7,1,3,5,Yes
+1321,Divya Sharma,Full Stack,9,5,9,5,2,6,7,4,Yes
+1322,Rohit Babu,DevOps,9,7,1,5,5,4,7,6,No
+1323,Nisha Rao,Backend,3,1,4,9,6,8,8,9,Yes
+1324,Deepa Patel,QA,9,1,6,1,9,2,7,9,No
+1325,Priya Rao,Backend,8,5,4,4,10,10,8,6,No
+1326,Keerthi Patel,Backend,1,3,7,2,1,3,2,9,Yes
+1327,Rahul Babu,Full Stack,8,4,5,4,9,3,3,3,Yes
+1328,Keerthi Reddy,Backend,2,1,7,4,5,8,7,2,No
+1329,Arjun Sharma,Full Stack,8,5,4,10,6,9,3,4,No
+1330,Deepa Babu,Backend,3,4,7,1,6,7,3,10,Yes
+1331,Sandeep Reddy,Backend,8,3,3,7,6,7,2,0,No
+1332,Anjali Patel,Data Science,5,8,6,1,8,2,4,7,Yes
+1333,Rohit Gupta,Data Science,4,3,8,5,4,10,5,0,Yes
+1334,Anjali Sharma,Cloud,4,3,5,1,3,6,6,7,Yes
+1335,Deepa Verma,Full Stack,2,5,2,9,8,2,9,1,Yes
+1336,Naveen Singh,QA,1,1,1,9,10,2,7,10,Yes
+1337,Vijay Gupta,Cloud,2,6,3,6,3,2,6,0,No
+1338,Harsha Rao,Full Stack,5,2,2,4,2,3,8,4,Yes
+1339,Anjali Verma,QA,4,3,10,9,1,9,5,5,No
+1340,Rohit Singh,Backend,3,4,9,9,4,2,1,1,No
+1341,Harsha Gupta,Backend,4,2,3,3,5,1,7,6,Yes
+1342,Anjali Rao,Data Science,2,10,4,4,4,10,9,0,No
+1343,Sai Gupta,Cloud,2,1,4,10,3,5,6,1,No
+1344,Keerthi Gupta,Full Stack,1,6,7,7,1,2,4,2,Yes
+1345,Sneha Kumar,Cloud,3,4,4,4,6,2,1,7,Yes
+1346,Divya Verma,Data Science,10,2,4,1,6,7,2,10,Yes
+1347,Varun Gupta,Full Stack,8,8,3,5,5,1,8,10,Yes
+1348,Vijay Singh,Frontend,10,9,2,2,5,4,4,3,Yes
+1349,Sandeep Patel,QA,10,1,7,7,6,7,7,1,Yes
+1350,Deepa Gupta,DevOps,5,1,5,8,10,1,2,7,Yes
+1351,Naveen Rao,QA,3,6,9,4,2,6,7,7,Yes
+1352,Rohit Verma,Data Science,5,3,8,7,9,4,2,3,Yes
+1353,Priya Singh,Full Stack,7,5,6,3,6,3,4,5,No
+1354,Naveen Singh,Frontend,8,6,9,10,4,3,7,8,Yes
+1355,Sneha Reddy,Backend,8,10,5,6,2,9,9,10,Yes
+1356,Nisha Singh,Data Science,9,10,6,8,5,5,6,4,Yes
+1357,Pooja Babu,AI,8,8,6,1,1,2,9,6,Yes
+1358,Divya Kumar,QA,1,6,8,3,1,5,3,3,Yes
+1359,Meghana Babu,AI,7,3,10,5,4,5,9,0,Yes
+1360,Vijay Reddy,DevOps,8,6,5,6,3,10,8,0,Yes
+1361,Varun Kumar,Backend,9,1,3,5,9,3,5,0,Yes
+1362,Pooja Verma,Full Stack,5,5,8,4,10,6,8,6,Yes
+1363,Nisha Verma,DevOps,6,7,8,5,2,4,10,7,Yes
+1364,Vijay Kumar,Cloud,1,3,5,9,8,9,7,1,Yes
+1365,Varun Singh,Frontend,2,5,8,1,1,9,10,4,Yes
+1366,Varun Rao,Backend,2,9,2,10,7,2,5,2,Yes
+1367,Anjali Singh,DevOps,6,7,7,8,6,6,3,2,Yes
+1368,Divya Singh,Frontend,3,4,6,2,7,2,9,0,No
+1369,Akhil Gupta,DevOps,7,4,10,5,3,3,4,10,No
+1370,Akhil Babu,Data Science,5,1,7,5,3,7,10,4,Yes
+1371,Naveen Gupta,Frontend,10,4,4,5,2,6,10,1,Yes
+1372,Divya Reddy,Data Science,6,4,1,8,3,8,5,8,Yes
+1373,Keerthi Gupta,AI,1,9,8,2,8,4,5,10,No
+1374,Deepa Babu,Backend,4,9,4,5,10,9,1,3,Yes
+1375,Rahul Babu,Frontend,7,6,2,5,2,10,2,6,Yes
+1376,Meghana Singh,Backend,1,6,9,6,5,2,8,9,Yes
+1377,Keerthi Gupta,QA,4,6,10,4,2,7,3,4,Yes
+1378,Sai Babu,AI,8,4,4,5,4,9,5,0,No
+1379,Naveen Sharma,Data Science,6,4,7,1,9,5,9,5,Yes
+1380,Meghana Verma,Cloud,5,2,1,3,6,7,1,7,Yes
+1381,Deepa Reddy,Full Stack,6,8,8,2,6,6,8,2,No
+1382,Divya Gupta,Frontend,9,7,4,6,5,1,4,4,No
+1383,Divya Singh,DevOps,3,7,3,3,1,2,4,9,Yes
+1384,Rahul Sharma,Data Science,8,1,4,10,9,2,6,5,Yes
+1385,Keerthi Naidu,Backend,1,4,4,6,7,2,2,9,No
+1386,Kiran Naidu,QA,10,10,8,2,10,1,8,2,Yes
+1387,Akhil Naidu,QA,10,3,2,8,10,7,2,3,Yes
+1388,Akhil Sharma,DevOps,10,4,1,4,2,4,1,0,Yes
+1389,Pooja Patel,Backend,1,9,10,7,5,1,3,7,Yes
+1390,Anjali Reddy,Full Stack,3,9,3,10,9,6,2,8,Yes
+1391,Pooja Sharma,Data Science,1,9,2,9,9,10,10,9,Yes
+1392,Sandeep Reddy,AI,9,10,5,8,7,1,9,3,Yes
+1393,Divya Naidu,Backend,2,4,7,2,10,2,9,8,Yes
+1394,Anjali Reddy,Backend,2,2,6,5,5,5,5,2,Yes
+1395,Meghana Verma,Backend,1,2,2,1,2,10,4,8,Yes
+1396,Vijay Gupta,Backend,2,1,1,1,3,7,1,2,Yes
+1397,Rohit Naidu,Frontend,3,5,5,6,1,6,7,1,Yes
+1398,Sneha Naidu,Cloud,5,4,1,7,9,1,6,3,Yes
+1399,Varun Verma,AI,4,6,2,9,3,2,1,5,Yes
+1400,Deepa Verma,Data Science,9,2,8,3,4,9,1,10,Yes
+1401,Akhil Singh,Data Science,4,4,5,1,5,7,2,2,Yes
+1402,Naveen Kumar,Frontend,7,4,6,5,1,2,4,10,Yes
+1403,Meghana Kumar,Data Science,10,2,7,5,2,2,2,8,Yes
+1404,Varun Reddy,Full Stack,9,2,8,9,5,8,3,1,Yes
+1405,Pooja Singh,Full Stack,8,2,8,6,6,4,1,6,No
+1406,Akhil Reddy,Backend,6,6,5,10,1,4,2,1,Yes
+1407,Meghana Rao,Frontend,3,1,3,8,2,1,7,4,Yes
+1408,Meghana Gupta,Backend,1,2,5,1,5,3,6,5,Yes
+1409,Sneha Kumar,Cloud,5,6,6,3,9,2,4,2,Yes
+1410,Pooja Sharma,Backend,4,4,7,6,4,8,5,0,Yes
+1411,Pooja Verma,Backend,5,1,8,8,8,2,2,7,Yes
+1412,Harsha Reddy,DevOps,2,8,8,3,4,7,8,0,Yes
+1413,Sai Rao,Cloud,8,8,4,6,9,1,2,8,Yes
+1414,Kiran Gupta,DevOps,2,1,7,9,1,4,9,2,Yes
+1415,Deepa Patel,Data Science,2,8,5,8,8,3,2,7,Yes
+1416,Anjali Patel,Frontend,6,2,2,8,8,5,3,8,Yes
+1417,Divya Sharma,QA,1,9,4,8,10,3,6,2,Yes
+1418,Deepa Sharma,Cloud,3,4,1,10,8,2,8,3,No
+1419,Rohit Naidu,Full Stack,4,5,6,10,4,2,7,0,Yes
+1420,Rahul Verma,QA,4,2,8,6,9,8,4,9,No
+1421,Kiran Naidu,Backend,5,8,5,4,6,1,7,2,Yes
+1422,Rahul Gupta,Cloud,3,4,1,3,10,5,10,7,Yes
+1423,Sandeep Singh,Full Stack,5,4,9,2,5,7,3,2,No
+1424,Arjun Gupta,Cloud,1,3,4,7,3,2,10,7,Yes
+1425,Nisha Gupta,Backend,3,5,7,2,1,7,2,0,No
+1426,Sai Rao,Full Stack,3,7,2,9,7,5,9,9,Yes
+1427,Akhil Naidu,Cloud,9,9,4,7,2,10,5,9,Yes
+1428,Nisha Patel,DevOps,6,9,5,2,1,10,8,3,Yes
+1429,Rahul Naidu,QA,6,3,8,6,4,7,2,3,Yes
+1430,Pooja Kumar,Backend,6,6,7,8,6,3,4,10,Yes
+1431,Nisha Reddy,AI,9,3,7,10,7,2,8,9,Yes
+1432,Deepa Gupta,Cloud,6,7,6,3,8,1,3,6,Yes
+1433,Rohit Babu,Backend,4,10,4,6,5,5,3,1,Yes
+1434,Meghana Sharma,Backend,1,10,9,7,9,5,1,1,Yes
+1435,Sneha Reddy,Backend,1,3,4,3,5,4,1,0,Yes
+1436,Sai Patel,Full Stack,8,6,2,9,6,6,5,6,Yes
+1437,Nisha Verma,AI,2,5,3,5,2,2,10,0,Yes
+1438,Nisha Kumar,Cloud,6,9,8,3,4,10,9,0,Yes
+1439,Vijay Singh,Frontend,1,4,5,2,8,2,2,9,Yes
+1440,Keerthi Naidu,Backend,10,2,8,10,7,3,1,3,No
+1441,Kiran Reddy,QA,4,5,9,7,9,9,6,0,Yes
+1442,Rahul Patel,Frontend,4,8,10,4,3,4,5,10,No
+1443,Arjun Kumar,AI,4,8,6,5,7,6,9,4,Yes
+1444,Naveen Verma,Data Science,5,1,6,9,4,3,3,10,No
+1445,Keerthi Sharma,Backend,6,2,9,9,6,8,9,4,Yes
+1446,Anjali Reddy,DevOps,7,8,2,5,9,4,8,5,No
+1447,Vijay Verma,QA,6,10,1,2,8,2,5,2,Yes
+1448,Sandeep Kumar,Data Science,8,10,1,5,2,6,7,8,Yes
+1449,Pooja Reddy,AI,1,5,3,9,2,2,6,2,No
+1450,Naveen Singh,Full Stack,4,3,7,7,6,6,2,3,Yes
+1451,Sandeep Reddy,Data Science,5,7,8,4,3,10,5,7,Yes
+1452,Kiran Kumar,Backend,8,2,9,6,4,1,5,8,Yes
+1453,Arjun Gupta,Cloud,6,3,6,4,7,1,1,3,Yes
+1454,Rahul Rao,AI,1,6,4,6,5,6,5,5,Yes
+1455,Pooja Singh,Frontend,2,4,1,7,10,4,1,2,Yes
+1456,Rohit Rao,Cloud,7,7,5,3,4,9,6,10,No
+1457,Varun Kumar,Cloud,3,9,1,9,8,6,8,7,Yes
+1458,Kiran Verma,Cloud,4,2,2,2,6,1,1,3,Yes
+1459,Naveen Reddy,QA,1,4,8,7,5,8,7,4,Yes
+1460,Meghana Naidu,Cloud,6,5,6,10,2,10,10,8,Yes
+1461,Keerthi Singh,AI,4,4,4,6,9,6,2,10,No
+1462,Priya Naidu,DevOps,1,3,7,2,3,9,5,8,Yes
+1463,Varun Reddy,Backend,10,1,4,6,7,3,7,10,Yes
+1464,Vijay Patel,Cloud,5,6,9,3,8,9,9,0,Yes
+1465,Arjun Gupta,DevOps,9,3,3,1,9,2,10,5,Yes
+1466,Priya Patel,AI,9,4,9,8,3,9,4,2,Yes
+1467,Keerthi Sharma,DevOps,3,10,5,10,5,4,7,3,Yes
+1468,Keerthi Sharma,Data Science,1,6,3,4,9,5,4,8,No
+1469,Akhil Gupta,Full Stack,4,10,2,8,10,4,5,6,No
+1470,Priya Naidu,AI,8,2,2,9,7,3,6,7,Yes
+1471,Kiran Babu,Cloud,7,4,4,4,3,7,6,9,Yes
+1472,Rohit Kumar,Backend,8,2,3,4,10,6,2,8,Yes
+1473,Vijay Naidu,QA,10,8,8,5,8,9,4,7,Yes
+1474,Arjun Babu,Full Stack,4,2,6,7,2,7,2,5,Yes
+1475,Deepa Verma,DevOps,3,8,10,9,1,1,8,5,Yes
+1476,Pooja Singh,Frontend,3,9,1,3,6,7,6,9,Yes
+1477,Akhil Verma,Full Stack,9,9,7,3,5,2,3,0,Yes
+1478,Harsha Naidu,QA,5,6,9,1,6,9,9,5,Yes
+1479,Harsha Reddy,Cloud,5,7,10,10,10,5,1,5,No
+1480,Sai Verma,AI,5,6,5,8,3,7,1,1,Yes
+1481,Priya Kumar,Full Stack,5,4,4,1,7,5,2,1,No
+1482,Sandeep Babu,Data Science,3,7,4,1,8,7,7,1,Yes
+1483,Sneha Gupta,Full Stack,5,1,2,1,3,2,1,0,Yes
+1484,Sneha Reddy,QA,3,2,3,4,10,6,4,5,Yes
+1485,Vijay Verma,DevOps,7,5,8,4,8,1,3,2,Yes
+1486,Arjun Verma,AI,8,9,10,1,8,9,10,0,Yes
+1487,Rahul Gupta,Cloud,7,9,3,1,9,9,3,7,Yes
+1488,Pooja Kumar,AI,9,9,1,6,7,4,10,6,Yes
+1489,Vijay Verma,QA,10,10,3,6,7,4,5,3,Yes
+1490,Naveen Sharma,Cloud,6,9,5,10,6,3,10,8,Yes
+1491,Nisha Reddy,QA,1,3,7,2,10,7,5,9,Yes
+1492,Rahul Reddy,Full Stack,2,7,5,2,10,7,8,4,Yes
+1493,Keerthi Verma,Data Science,1,8,5,4,2,5,5,5,Yes
+1494,Divya Babu,DevOps,10,5,8,6,7,8,2,0,Yes
+1495,Arjun Rao,AI,10,9,3,6,7,4,5,8,Yes
+1496,Harsha Sharma,Data Science,2,1,4,8,10,8,2,4,Yes
+1497,Naveen Kumar,Full Stack,2,3,9,5,6,3,3,3,Yes
+1498,Akhil Rao,Frontend,1,4,3,10,5,2,7,8,Yes
+1499,Keerthi Patel,Data Science,7,8,6,1,7,4,8,7,No
+1500,Kiran Rao,Full Stack,9,2,9,6,7,3,3,7,Yes
+1501,Nisha Gupta,Cloud,2,9,8,10,6,3,6,1,Yes
+1502,Anjali Kumar,QA,10,5,6,7,10,9,3,5,Yes
+1503,Deepa Patel,QA,2,5,8,6,10,6,8,10,Yes
+1504,Sneha Verma,Backend,10,4,5,5,4,10,2,6,Yes
+1505,Sandeep Reddy,Backend,9,9,2,4,2,5,2,3,Yes
+1506,Rahul Rao,AI,7,2,5,6,10,1,9,6,Yes
+1507,Meghana Babu,Full Stack,1,10,4,3,4,2,4,1,Yes
+1508,Divya Verma,DevOps,7,1,2,10,7,2,5,8,Yes
+1509,Varun Sharma,AI,1,7,10,9,7,3,6,5,Yes
+1510,Varun Verma,Frontend,9,3,3,3,3,3,2,9,Yes
+1511,Anjali Kumar,Frontend,9,10,10,2,9,8,7,7,Yes
+1512,Rahul Sharma,Backend,7,3,4,1,4,6,4,1,No
+1513,Meghana Singh,DevOps,6,8,1,4,1,8,9,3,No
+1514,Naveen Kumar,Backend,2,5,2,6,2,6,2,6,Yes
+1515,Sai Babu,QA,4,3,3,5,7,6,2,8,Yes
+1516,Sneha Gupta,AI,8,2,3,1,5,9,1,5,Yes
+1517,Divya Patel,DevOps,3,4,4,7,5,8,2,3,No
+1518,Rahul Patel,DevOps,2,4,7,2,9,5,6,5,Yes
+1519,Deepa Patel,AI,7,7,7,2,3,2,2,0,Yes
+1520,Nisha Reddy,DevOps,9,8,5,4,2,8,10,7,Yes
+1521,Meghana Naidu,Full Stack,3,2,8,7,3,1,3,9,No
+1522,Priya Reddy,Data Science,6,4,1,4,10,5,6,2,Yes
+1523,Varun Singh,Frontend,3,8,8,3,1,3,2,8,Yes
+1524,Akhil Kumar,Frontend,2,2,7,2,4,1,3,0,No
+1525,Sai Rao,Cloud,9,10,8,10,9,4,5,8,Yes
+1526,Deepa Kumar,Cloud,6,9,9,10,4,10,5,10,Yes
+1527,Divya Sharma,DevOps,7,10,3,1,9,5,5,1,Yes
+1528,Keerthi Verma,QA,4,9,9,7,9,5,5,6,No
+1529,Priya Rao,QA,6,4,8,6,5,8,6,1,Yes
+1530,Kiran Patel,DevOps,5,6,1,5,9,1,6,5,Yes
+1531,Vijay Gupta,Frontend,4,6,6,8,2,3,8,1,Yes
+1532,Nisha Naidu,AI,3,6,7,8,5,7,3,5,Yes
+1533,Sneha Kumar,Cloud,5,1,4,6,1,3,1,6,Yes
+1534,Arjun Verma,Data Science,2,5,8,9,7,10,5,0,Yes
+1535,Sneha Singh,AI,6,2,6,6,3,1,10,3,Yes
+1536,Meghana Gupta,Backend,5,2,4,4,4,8,10,9,No
+1537,Anjali Sharma,Cloud,9,10,2,9,8,2,4,3,Yes
+1538,Vijay Verma,AI,4,2,6,7,4,7,4,5,Yes
+1539,Pooja Sharma,Frontend,5,8,8,8,1,1,7,7,Yes
+1540,Naveen Kumar,QA,9,7,3,2,5,8,2,4,Yes
+1541,Kiran Sharma,Data Science,2,2,3,6,1,7,7,8,Yes
+1542,Varun Babu,Cloud,3,2,9,9,8,2,6,4,No
+1543,Kiran Patel,DevOps,6,6,10,10,9,10,5,4,Yes
+1544,Naveen Verma,Data Science,6,9,6,3,6,2,6,2,Yes
+1545,Varun Patel,DevOps,1,3,4,9,8,6,7,4,Yes
+1546,Keerthi Kumar,Cloud,1,1,7,4,6,7,1,7,Yes
+1547,Kiran Babu,Full Stack,2,3,3,5,9,3,10,2,Yes
+1548,Deepa Rao,Full Stack,8,10,2,3,5,5,5,10,Yes
+1549,Naveen Gupta,Backend,8,6,10,3,6,8,8,8,No
+1550,Priya Reddy,Data Science,10,10,1,10,9,3,5,1,Yes
+1551,Divya Sharma,AI,10,4,8,2,8,9,4,2,Yes
+1552,Deepa Gupta,AI,3,6,6,2,2,1,10,1,Yes
+1553,Rohit Rao,Frontend,2,4,8,10,5,9,1,0,Yes
+1554,Akhil Rao,Data Science,9,8,10,10,3,7,9,7,Yes
+1555,Keerthi Patel,Backend,5,5,9,4,3,5,7,0,Yes
+1556,Kiran Naidu,Cloud,8,9,6,9,8,1,10,5,Yes
+1557,Sneha Verma,QA,7,3,9,3,7,3,8,8,Yes
+1558,Kiran Patel,Cloud,10,2,5,5,6,2,8,4,Yes
+1559,Meghana Patel,Cloud,7,1,5,5,3,9,9,9,Yes
+1560,Arjun Kumar,Frontend,2,7,8,7,7,4,2,2,Yes
+1561,Divya Kumar,Cloud,4,7,7,5,3,2,3,9,No
+1562,Sneha Naidu,Backend,8,9,8,2,1,4,8,0,No
+1563,Meghana Reddy,DevOps,4,5,10,4,10,3,6,5,Yes
+1564,Sai Kumar,Frontend,3,5,9,2,1,10,1,3,Yes
+1565,Sai Rao,Frontend,2,5,8,3,5,1,5,7,Yes
+1566,Akhil Singh,Data Science,4,1,2,6,2,8,8,0,No
+1567,Kiran Verma,AI,6,7,7,9,7,4,5,6,Yes
+1568,Divya Naidu,DevOps,10,9,8,5,3,7,7,3,Yes
+1569,Sandeep Patel,QA,10,4,9,9,2,2,6,6,No
+1570,Rahul Rao,QA,3,4,8,3,5,7,4,2,Yes
+1571,Rahul Rao,AI,7,8,6,9,10,4,6,1,Yes
+1572,Sai Rao,AI,5,5,9,3,2,2,2,4,Yes
+1573,Varun Kumar,DevOps,9,7,2,2,9,8,5,7,No
+1574,Pooja Reddy,DevOps,4,7,4,6,8,7,7,8,Yes
+1575,Nisha Reddy,AI,8,5,4,3,8,7,10,4,Yes
+1576,Naveen Babu,Full Stack,7,3,5,4,2,9,1,6,Yes
+1577,Naveen Naidu,Frontend,10,8,2,2,2,7,5,8,Yes
+1578,Rahul Singh,Cloud,3,8,2,1,1,3,9,3,Yes
+1579,Sai Babu,Backend,10,9,2,3,5,7,8,4,Yes
+1580,Deepa Sharma,Data Science,9,7,5,10,1,2,2,6,Yes
+1581,Kiran Gupta,Frontend,8,5,3,10,7,1,5,7,Yes
+1582,Rohit Babu,Frontend,9,2,2,9,8,6,4,5,Yes
+1583,Divya Babu,Frontend,5,6,4,7,9,5,10,9,No
+1584,Vijay Naidu,Frontend,10,4,3,9,3,9,1,1,Yes
+1585,Sneha Verma,Frontend,10,4,7,8,3,2,5,10,No
+1586,Sneha Naidu,DevOps,1,4,7,7,7,4,6,10,Yes
+1587,Rohit Singh,DevOps,9,7,4,7,3,9,6,8,Yes
+1588,Sai Patel,Data Science,9,3,6,5,8,8,6,4,Yes
+1589,Sneha Babu,Full Stack,3,2,3,10,9,4,8,5,No
+1590,Divya Kumar,Full Stack,9,4,6,5,5,2,5,3,Yes
+1591,Rahul Singh,Backend,7,8,1,8,7,1,2,3,Yes
+1592,Akhil Sharma,Data Science,8,7,10,9,2,4,8,4,Yes
+1593,Priya Verma,AI,2,10,1,10,8,9,3,6,Yes
+1594,Sandeep Naidu,Frontend,6,7,3,4,2,10,6,9,Yes
+1595,Kiran Rao,Cloud,1,9,6,9,2,1,6,4,Yes
+1596,Nisha Rao,DevOps,9,8,8,8,8,10,6,1,Yes
+1597,Sneha Reddy,Backend,3,4,3,4,8,6,4,5,No
+1598,Keerthi Naidu,AI,3,1,3,8,2,2,8,0,Yes
+1599,Harsha Singh,Data Science,7,4,3,1,10,7,4,5,Yes
+1600,Harsha Singh,DevOps,1,9,1,6,1,10,7,3,Yes
+1601,Rahul Sharma,Data Science,1,7,8,8,6,2,10,6,Yes
+1602,Rahul Singh,Frontend,7,10,2,8,9,9,7,1,Yes
+1603,Pooja Reddy,QA,7,9,10,1,2,10,8,4,Yes
+1604,Vijay Gupta,Frontend,1,8,4,6,10,8,7,1,Yes
+1605,Naveen Gupta,AI,6,5,9,4,10,7,10,10,Yes
+1606,Keerthi Babu,Full Stack,10,8,5,9,1,5,1,2,Yes
+1607,Priya Patel,AI,3,5,4,7,4,9,10,5,Yes
+1608,Arjun Reddy,Backend,8,9,7,6,3,8,3,8,No
+1609,Rohit Verma,AI,9,5,8,1,2,3,1,6,No
+1610,Sai Verma,Cloud,2,3,7,3,5,9,1,9,No
+1611,Keerthi Babu,Full Stack,8,2,4,3,5,4,1,0,No
+1612,Nisha Reddy,Full Stack,8,9,6,3,3,6,7,10,Yes
+1613,Meghana Naidu,Frontend,5,10,9,3,3,10,6,2,Yes
+1614,Rahul Reddy,Backend,5,1,5,6,2,5,8,8,Yes
+1615,Anjali Reddy,Cloud,7,3,3,4,2,1,2,10,Yes
+1616,Arjun Patel,QA,1,7,8,2,1,7,6,3,Yes
+1617,Vijay Verma,QA,9,6,3,7,2,5,7,4,Yes
+1618,Anjali Patel,DevOps,6,8,5,4,8,5,7,9,No
+1619,Anjali Naidu,Data Science,10,8,7,5,8,5,7,1,Yes
+1620,Sneha Babu,DevOps,4,1,8,7,6,7,2,8,Yes
+1621,Sai Singh,Full Stack,5,7,9,3,5,6,8,7,Yes
+1622,Meghana Naidu,Full Stack,3,5,9,1,7,1,5,8,No
+1623,Varun Patel,DevOps,1,8,7,4,2,2,4,4,Yes
+1624,Vijay Verma,QA,7,6,7,2,4,2,5,8,Yes
+1625,Keerthi Singh,Cloud,10,7,3,4,10,9,9,6,Yes
+1626,Pooja Verma,QA,8,1,8,10,9,4,1,2,Yes
+1627,Rohit Reddy,Backend,4,8,5,8,9,7,9,1,Yes
+1628,Sai Kumar,Backend,2,7,3,9,5,6,2,2,Yes
+1629,Vijay Patel,Data Science,1,2,8,6,1,7,5,5,Yes
+1630,Akhil Rao,Full Stack,8,3,3,8,6,3,10,10,No
+1631,Sandeep Reddy,Backend,5,6,5,9,4,2,9,5,Yes
+1632,Naveen Verma,AI,1,8,7,6,5,8,4,9,Yes
+1633,Rohit Patel,Cloud,9,8,10,6,7,2,1,9,No
+1634,Rahul Gupta,DevOps,6,8,4,7,9,10,4,7,No
+1635,Harsha Patel,Cloud,8,1,5,5,3,8,10,10,No
+1636,Rohit Babu,QA,10,3,4,5,7,6,1,1,Yes
+1637,Kiran Gupta,Full Stack,3,7,5,2,6,10,3,1,Yes
+1638,Divya Singh,Frontend,8,5,9,6,5,1,4,5,Yes
+1639,Kiran Singh,Frontend,6,1,5,5,1,9,5,2,Yes
+1640,Anjali Verma,Cloud,2,9,3,7,5,2,10,7,Yes
+1641,Varun Babu,AI,6,7,10,5,9,3,8,7,Yes
+1642,Arjun Patel,Frontend,10,2,4,4,4,1,4,8,Yes
+1643,Sandeep Naidu,Cloud,8,6,1,4,4,7,9,7,Yes
+1644,Deepa Sharma,Data Science,5,6,2,8,3,9,9,2,No
+1645,Anjali Babu,Full Stack,7,3,5,4,10,6,8,1,No
+1646,Deepa Singh,Backend,6,1,8,8,4,4,9,8,No
+1647,Anjali Naidu,Backend,10,2,6,3,2,4,9,10,Yes
+1648,Sai Singh,Data Science,9,1,5,7,8,8,5,5,Yes
+1649,Sandeep Sharma,Backend,8,3,2,4,6,10,7,3,No
+1650,Sai Reddy,AI,10,3,1,9,8,8,10,10,No
+1651,Nisha Sharma,DevOps,10,5,9,1,5,3,8,3,Yes
+1652,Kiran Patel,Full Stack,1,10,5,3,8,7,6,0,Yes
+1653,Priya Babu,Data Science,8,10,1,7,3,8,8,2,Yes
+1654,Divya Singh,Full Stack,9,7,5,5,2,4,2,7,No
+1655,Varun Gupta,Data Science,9,9,9,3,9,4,3,0,Yes
+1656,Akhil Verma,Backend,2,1,7,3,1,2,8,7,No
+1657,Kiran Singh,Frontend,4,3,9,10,8,8,3,0,Yes
+1658,Kiran Verma,Data Science,4,8,2,2,6,9,9,9,Yes
+1659,Priya Rao,AI,8,10,7,10,1,3,6,6,Yes
+1660,Sai Singh,Backend,9,9,6,9,7,3,7,4,Yes
+1661,Naveen Reddy,QA,1,6,2,7,8,8,3,9,Yes
+1662,Priya Patel,AI,3,1,5,8,6,1,4,10,Yes
+1663,Nisha Naidu,QA,7,2,4,3,6,2,6,9,No
+1664,Keerthi Kumar,AI,7,4,2,8,10,8,10,2,Yes
+1665,Meghana Sharma,DevOps,7,4,9,2,10,4,8,5,Yes
+1666,Deepa Reddy,QA,10,3,9,6,2,6,10,0,Yes
+1667,Vijay Gupta,Full Stack,9,6,1,8,2,6,9,3,Yes
+1668,Rohit Babu,Full Stack,9,5,5,10,5,8,3,4,Yes
+1669,Keerthi Patel,Full Stack,10,4,8,3,4,6,3,6,No
+1670,Rohit Singh,QA,7,3,6,1,7,5,3,8,Yes
+1671,Kiran Singh,Frontend,3,3,6,8,9,9,10,3,Yes
+1672,Deepa Babu,Frontend,1,7,3,2,5,2,4,1,No
+1673,Sandeep Naidu,Cloud,10,4,5,5,6,1,10,10,Yes
+1674,Meghana Sharma,AI,3,10,5,9,2,10,7,3,Yes
+1675,Sandeep Verma,QA,1,5,5,2,7,6,9,4,Yes
+1676,Kiran Gupta,Cloud,5,5,5,10,2,4,1,1,Yes
+1677,Varun Gupta,Full Stack,7,6,5,4,3,9,9,4,Yes
+1678,Anjali Babu,Full Stack,1,4,6,9,9,8,3,8,No
+1679,Vijay Gupta,QA,3,1,6,2,1,6,3,0,Yes
+1680,Sneha Kumar,Frontend,5,2,9,3,7,3,9,10,Yes
+1681,Sneha Kumar,QA,3,8,7,3,3,5,7,2,Yes
+1682,Sandeep Patel,DevOps,6,2,9,6,10,8,2,8,Yes
+1683,Meghana Reddy,Frontend,10,2,3,6,6,7,1,8,Yes
+1684,Sneha Singh,Frontend,6,1,3,5,2,6,6,5,Yes
+1685,Keerthi Naidu,AI,6,5,6,9,2,6,1,5,Yes
+1686,Divya Singh,Cloud,9,9,10,6,8,5,3,1,No
+1687,Rohit Reddy,Backend,7,1,1,9,5,9,9,2,Yes
+1688,Sandeep Babu,Data Science,3,4,2,3,8,10,1,3,Yes
+1689,Rahul Patel,Full Stack,7,9,3,3,9,10,7,7,No
+1690,Rahul Patel,Cloud,5,9,8,1,6,7,3,10,Yes
+1691,Arjun Gupta,Cloud,1,8,9,9,3,1,6,7,Yes
+1692,Pooja Verma,AI,8,1,2,8,2,2,10,6,Yes
+1693,Nisha Naidu,Data Science,8,9,9,8,10,5,9,9,Yes
+1694,Harsha Patel,DevOps,2,7,2,9,6,3,9,6,No
+1695,Kiran Patel,Backend,4,4,6,1,7,5,5,0,Yes
+1696,Vijay Rao,DevOps,10,5,10,3,8,8,8,4,Yes
+1697,Anjali Naidu,Cloud,3,9,1,8,3,4,5,5,Yes
+1698,Naveen Reddy,Cloud,1,10,6,6,7,10,2,5,Yes
+1699,Deepa Rao,Full Stack,3,1,10,2,8,9,6,3,No
+1700,Anjali Sharma,Cloud,4,7,9,5,6,5,9,0,Yes
+1701,Sandeep Rao,Cloud,2,10,9,7,10,5,1,5,Yes
+1702,Rohit Rao,AI,6,1,10,1,4,9,9,10,Yes
+1703,Naveen Verma,Data Science,9,5,6,2,3,2,8,7,Yes
+1704,Sneha Babu,Frontend,9,6,8,5,7,10,9,9,No
+1705,Kiran Reddy,AI,9,9,10,1,3,8,6,2,Yes
+1706,Meghana Rao,DevOps,4,1,2,9,3,3,5,7,No
+1707,Sneha Sharma,AI,10,6,6,1,1,7,5,3,Yes
+1708,Anjali Naidu,Backend,2,4,2,4,4,2,8,9,No
+1709,Deepa Singh,Cloud,8,3,7,8,3,6,7,7,Yes
+1710,Anjali Reddy,QA,9,8,2,2,4,6,3,1,Yes
+1711,Vijay Naidu,QA,7,3,10,7,8,3,8,4,Yes
+1712,Naveen Babu,Full Stack,6,6,4,10,4,4,8,6,Yes
+1713,Harsha Singh,Full Stack,4,4,6,6,2,2,5,1,Yes
+1714,Keerthi Naidu,AI,7,2,10,1,9,7,4,0,No
+1715,Arjun Patel,Cloud,7,6,4,6,10,4,9,4,Yes
+1716,Rahul Patel,Cloud,9,1,1,5,1,10,2,0,Yes
+1717,Pooja Babu,DevOps,8,6,1,10,8,3,10,0,Yes
+1718,Keerthi Verma,Frontend,9,8,1,5,6,6,1,1,Yes
+1719,Sai Naidu,AI,9,7,2,8,2,2,5,0,Yes
+1720,Sandeep Babu,Backend,7,4,2,6,10,1,9,6,Yes
+1721,Meghana Gupta,Full Stack,9,1,2,3,4,4,3,5,No
+1722,Pooja Sharma,Cloud,7,3,9,8,4,5,9,0,Yes
+1723,Deepa Singh,Backend,8,4,5,1,6,7,10,3,Yes
+1724,Meghana Singh,Data Science,2,2,2,5,9,2,8,0,No
+1725,Sai Gupta,AI,4,1,3,10,9,4,10,9,Yes
+1726,Akhil Rao,Cloud,3,6,8,3,8,5,9,7,Yes
+1727,Rohit Patel,Backend,8,5,10,10,10,9,6,10,Yes
+1728,Sandeep Kumar,Data Science,2,4,3,1,3,8,3,0,Yes
+1729,Varun Singh,Backend,8,1,5,4,6,3,7,4,Yes
+1730,Deepa Kumar,AI,9,5,10,8,1,4,2,7,Yes
+1731,Kiran Naidu,Full Stack,2,9,8,9,2,1,6,2,Yes
+1732,Kiran Gupta,DevOps,9,2,1,4,10,5,2,1,Yes
+1733,Varun Reddy,Backend,10,7,5,4,5,7,10,1,Yes
+1734,Akhil Rao,DevOps,7,2,7,9,3,3,3,4,Yes
+1735,Arjun Babu,Backend,8,9,3,4,4,3,3,6,Yes
+1736,Varun Verma,Data Science,4,2,10,9,1,1,2,9,Yes
+1737,Naveen Reddy,Data Science,6,4,10,7,9,6,6,6,Yes
+1738,Sandeep Babu,Full Stack,9,1,5,4,4,3,10,6,Yes
+1739,Akhil Singh,QA,4,2,8,7,7,5,5,6,Yes
+1740,Nisha Naidu,AI,8,8,6,9,1,8,3,8,No
+1741,Rohit Reddy,QA,8,2,2,3,8,8,6,7,Yes
+1742,Divya Verma,DevOps,10,3,8,1,9,2,6,4,Yes
+1743,Deepa Verma,DevOps,8,10,1,3,3,4,6,3,Yes
+1744,Pooja Kumar,QA,10,10,9,1,10,10,4,5,Yes
+1745,Arjun Babu,Data Science,5,6,7,8,5,7,9,5,Yes
+1746,Divya Patel,Backend,8,5,3,8,9,2,4,7,Yes
+1747,Sai Singh,Frontend,2,2,2,6,8,4,8,1,No
+1748,Harsha Verma,Frontend,3,8,3,1,3,4,10,7,No
+1749,Arjun Patel,QA,5,8,1,2,7,5,4,8,No
+1750,Rohit Reddy,Frontend,10,1,5,3,4,3,10,8,No
+1751,Keerthi Kumar,QA,1,3,4,9,6,5,5,0,No
+1752,Keerthi Reddy,Backend,7,5,8,3,5,2,3,3,Yes
+1753,Kiran Naidu,Full Stack,2,6,8,6,9,7,3,2,Yes
+1754,Pooja Sharma,QA,2,2,2,7,3,4,2,3,Yes
+1755,Deepa Reddy,Data Science,7,9,6,2,1,9,3,8,Yes
+1756,Harsha Gupta,QA,6,2,6,2,2,7,2,5,Yes
+1757,Nisha Gupta,AI,6,6,2,8,4,10,8,1,Yes
+1758,Arjun Sharma,Full Stack,10,1,1,2,3,5,10,4,Yes
+1759,Anjali Reddy,Cloud,4,9,10,1,3,10,4,9,Yes
+1760,Divya Babu,AI,2,2,4,3,1,2,2,4,Yes
+1761,Pooja Babu,DevOps,6,8,1,10,4,2,10,7,No
+1762,Varun Singh,QA,10,7,10,7,3,1,10,5,Yes
+1763,Rahul Kumar,AI,9,5,6,9,10,8,8,10,Yes
+1764,Anjali Rao,Full Stack,9,1,9,4,7,8,4,5,Yes
+1765,Arjun Rao,Cloud,4,5,2,10,10,1,1,10,Yes
+1766,Naveen Naidu,Frontend,5,3,7,6,4,2,8,9,Yes
+1767,Anjali Patel,Frontend,1,5,10,8,8,9,7,7,Yes
+1768,Varun Rao,AI,8,1,8,7,1,6,6,3,Yes
+1769,Rahul Babu,QA,6,4,3,2,7,1,6,6,Yes
+1770,Naveen Babu,AI,1,7,8,9,1,10,3,0,Yes
+1771,Sai Babu,Full Stack,4,2,5,8,7,6,3,2,No
+1772,Varun Sharma,Data Science,2,9,10,8,2,10,10,5,Yes
+1773,Deepa Kumar,QA,1,4,3,2,2,10,9,6,No
+1774,Harsha Reddy,Cloud,3,9,3,8,9,6,5,10,Yes
+1775,Akhil Naidu,Frontend,7,5,9,4,3,3,5,7,Yes
+1776,Pooja Reddy,Frontend,8,1,5,5,2,2,2,7,Yes
+1777,Deepa Sharma,DevOps,8,4,9,10,3,2,8,2,Yes
+1778,Rohit Reddy,QA,8,3,7,9,1,6,7,0,Yes
+1779,Divya Reddy,Cloud,3,8,4,5,8,2,3,9,No
+1780,Nisha Rao,Backend,5,1,7,6,6,9,2,9,Yes
+1781,Harsha Singh,QA,2,1,6,2,3,9,1,7,Yes
+1782,Akhil Sharma,Cloud,1,10,6,5,10,9,4,1,Yes
+1783,Rohit Reddy,Data Science,8,4,6,5,1,10,4,1,Yes
+1784,Kiran Singh,DevOps,5,10,6,9,6,9,6,3,Yes
+1785,Sandeep Gupta,Data Science,8,2,4,6,9,8,1,3,Yes
+1786,Kiran Sharma,Cloud,9,9,9,3,3,6,3,5,Yes
+1787,Sandeep Naidu,Full Stack,6,2,6,8,4,5,8,8,Yes
+1788,Priya Naidu,Cloud,2,10,3,6,7,6,2,8,Yes
+1789,Keerthi Babu,QA,9,5,9,8,3,4,3,8,Yes
+1790,Pooja Singh,AI,1,7,3,1,9,3,5,8,Yes
+1791,Keerthi Singh,DevOps,6,7,9,5,1,9,4,2,Yes
+1792,Varun Patel,Cloud,1,6,6,3,5,7,4,5,Yes
+1793,Anjali Rao,QA,7,6,5,4,8,10,9,5,Yes
+1794,Vijay Singh,Data Science,5,2,8,3,6,3,10,2,No
+1795,Deepa Patel,Backend,4,3,8,3,10,5,2,1,Yes
+1796,Vijay Gupta,QA,2,6,8,6,2,2,2,6,Yes
+1797,Varun Rao,Cloud,9,5,1,4,3,2,9,3,No
+1798,Keerthi Kumar,DevOps,1,3,4,6,5,10,5,9,Yes
+1799,Arjun Singh,Full Stack,9,8,5,4,2,5,7,9,Yes
+1800,Rohit Gupta,Frontend,1,2,4,3,9,6,1,1,Yes
+1801,Divya Patel,DevOps,3,9,5,4,1,4,4,10,Yes
+1802,Divya Reddy,QA,6,2,9,8,6,7,9,0,Yes
+1803,Divya Babu,AI,7,10,6,1,5,3,7,9,Yes
+1804,Kiran Babu,AI,3,3,10,9,1,7,1,2,Yes
+1805,Naveen Reddy,DevOps,9,3,1,7,8,1,4,7,Yes
+1806,Anjali Singh,Data Science,10,10,8,4,1,8,3,6,Yes
+1807,Naveen Reddy,DevOps,10,5,8,1,7,6,9,9,Yes
+1808,Naveen Patel,Frontend,8,1,2,3,6,9,1,10,Yes
+1809,Naveen Gupta,QA,7,5,7,9,10,4,1,0,Yes
+1810,Naveen Reddy,Full Stack,2,1,10,4,2,3,6,10,No
+1811,Naveen Sharma,Cloud,9,2,9,7,8,3,7,2,Yes
+1812,Anjali Naidu,Data Science,9,8,6,6,2,10,2,8,Yes
+1813,Naveen Kumar,Cloud,8,4,8,3,8,3,4,5,Yes
+1814,Akhil Naidu,DevOps,5,8,7,1,7,7,4,7,Yes
+1815,Harsha Verma,QA,1,4,6,5,9,5,3,3,No
+1816,Sai Patel,Cloud,3,2,9,3,1,5,9,5,Yes
+1817,Rohit Patel,QA,9,4,10,2,2,9,1,10,Yes
+1818,Sandeep Naidu,Frontend,9,10,3,10,9,3,7,2,Yes
+1819,Arjun Reddy,DevOps,1,5,8,9,9,1,9,4,Yes
+1820,Pooja Rao,QA,2,9,3,3,8,3,1,5,Yes
+1821,Varun Babu,AI,3,4,2,1,1,3,4,4,Yes
+1822,Anjali Patel,Cloud,6,2,9,8,3,6,8,1,Yes
+1823,Divya Reddy,Full Stack,8,2,4,10,9,3,3,3,Yes
+1824,Akhil Patel,Cloud,10,1,6,2,6,10,6,1,Yes
+1825,Rohit Babu,Cloud,4,7,10,10,5,3,4,4,No
+1826,Rahul Kumar,Frontend,2,6,1,8,9,8,9,1,No
+1827,Arjun Rao,Frontend,8,4,3,4,8,10,6,0,Yes
+1828,Nisha Rao,AI,2,9,8,8,5,9,9,9,Yes
+1829,Sneha Naidu,Full Stack,5,5,2,7,1,2,5,3,Yes
+1830,Sandeep Patel,QA,7,6,10,3,9,7,10,7,Yes
+1831,Sandeep Patel,Frontend,8,3,6,5,2,9,10,2,Yes
+1832,Rahul Naidu,Frontend,7,4,6,8,1,2,5,4,Yes
+1833,Arjun Sharma,Frontend,10,7,3,5,9,7,6,8,Yes
+1834,Sandeep Verma,AI,2,2,1,5,7,2,2,3,Yes
+1835,Kiran Verma,Data Science,1,2,10,4,6,4,3,5,No
+1836,Keerthi Gupta,Full Stack,3,2,4,8,2,1,9,0,Yes
+1837,Arjun Rao,Full Stack,6,6,9,10,1,10,9,6,Yes
+1838,Naveen Rao,Frontend,5,7,6,2,3,10,9,1,Yes
+1839,Varun Verma,Data Science,2,8,5,10,10,7,6,7,Yes
+1840,Meghana Naidu,Frontend,5,5,3,2,9,1,4,2,Yes
+1841,Rahul Babu,Cloud,5,5,8,2,4,4,9,0,Yes
+1842,Harsha Gupta,Full Stack,2,9,6,2,3,2,2,9,Yes
+1843,Harsha Patel,Frontend,2,7,2,8,1,2,6,3,Yes
+1844,Priya Gupta,Data Science,7,3,5,8,4,7,8,3,Yes
+1845,Naveen Kumar,AI,6,10,9,4,10,10,8,8,Yes
+1846,Nisha Patel,Backend,8,1,7,9,3,4,9,8,Yes
+1847,Meghana Sharma,QA,9,8,1,9,1,1,7,1,Yes
+1848,Vijay Verma,Frontend,6,4,8,5,8,4,5,5,Yes
+1849,Divya Verma,Full Stack,5,7,9,2,6,3,8,9,Yes
+1850,Varun Verma,QA,7,7,9,6,3,6,3,0,Yes
+1851,Deepa Verma,Full Stack,8,8,3,7,4,4,6,10,Yes
+1852,Nisha Sharma,Backend,5,5,4,7,3,1,1,8,Yes
+1853,Sai Rao,DevOps,3,10,10,2,4,3,3,3,Yes
+1854,Priya Babu,Data Science,4,4,3,1,2,5,3,1,Yes
+1855,Arjun Reddy,DevOps,10,5,2,1,9,5,6,0,Yes
+1856,Sandeep Kumar,Backend,7,5,4,2,3,3,1,9,Yes
+1857,Nisha Kumar,AI,4,5,1,8,6,8,1,2,No
+1858,Meghana Verma,Full Stack,7,9,8,8,1,4,9,7,Yes
+1859,Deepa Singh,AI,4,5,4,8,4,9,3,1,Yes
+1860,Anjali Singh,QA,3,10,8,2,6,2,1,9,Yes
+1861,Rohit Kumar,Full Stack,3,10,10,10,3,4,2,4,Yes
+1862,Naveen Rao,QA,5,7,2,5,1,1,6,8,No
+1863,Rohit Singh,Data Science,2,9,10,2,9,6,9,3,No
+1864,Sneha Patel,DevOps,3,6,9,3,7,7,1,1,Yes
+1865,Rahul Reddy,Full Stack,3,2,5,10,9,6,9,3,Yes
+1866,Anjali Patel,Backend,7,1,2,10,8,6,1,9,Yes
+1867,Sai Gupta,AI,7,2,4,9,9,6,5,0,Yes
+1868,Nisha Singh,Frontend,9,9,7,1,10,7,2,6,Yes
+1869,Anjali Singh,Frontend,7,1,7,1,4,4,10,3,Yes
+1870,Kiran Kumar,Frontend,6,2,1,2,2,6,10,1,No
+1871,Keerthi Sharma,AI,4,6,6,3,1,2,1,8,Yes
+1872,Divya Singh,Full Stack,10,6,4,5,3,6,8,6,No
+1873,Naveen Reddy,Backend,2,10,5,3,8,6,9,7,Yes
+1874,Keerthi Naidu,Backend,1,10,5,4,1,7,6,4,Yes
+1875,Sandeep Kumar,Cloud,7,9,3,9,10,6,4,7,Yes
+1876,Vijay Gupta,Cloud,1,9,4,3,10,8,1,1,Yes
+1877,Pooja Kumar,DevOps,6,1,10,5,4,10,4,3,Yes
+1878,Rahul Babu,Data Science,8,7,6,1,6,7,9,7,Yes
+1879,Deepa Kumar,Backend,6,8,6,8,2,7,4,0,Yes
+1880,Anjali Naidu,DevOps,9,8,2,2,6,9,10,2,Yes
+1881,Priya Singh,Backend,5,8,6,3,3,5,6,5,Yes
+1882,Deepa Sharma,Backend,2,5,6,2,4,10,4,0,Yes
+1883,Vijay Patel,Full Stack,2,8,4,7,10,10,3,1,Yes
+1884,Sai Naidu,AI,3,8,4,5,4,5,8,9,No
+1885,Kiran Babu,AI,6,1,1,8,2,3,10,2,Yes
+1886,Priya Rao,Backend,10,10,8,6,6,2,5,5,Yes
+1887,Priya Babu,Backend,1,10,6,4,3,2,10,4,Yes
+1888,Anjali Sharma,Data Science,5,8,5,6,6,10,9,6,Yes
+1889,Vijay Patel,Cloud,6,1,7,5,4,4,1,2,Yes
+1890,Arjun Verma,QA,2,6,3,8,3,7,5,10,Yes
+1891,Divya Kumar,Frontend,2,1,9,2,7,8,1,2,Yes
+1892,Rahul Patel,Frontend,9,3,4,9,8,1,8,0,Yes
+1893,Naveen Reddy,DevOps,9,9,6,9,4,3,7,1,Yes
+1894,Anjali Verma,Frontend,7,7,1,9,4,1,6,8,Yes
+1895,Priya Verma,Cloud,7,5,1,6,3,9,8,6,No
+1896,Nisha Rao,DevOps,7,10,8,3,6,4,9,1,Yes
+1897,Vijay Sharma,Frontend,7,10,2,5,4,10,8,5,Yes
+1898,Akhil Verma,Full Stack,3,4,8,3,5,10,6,5,Yes
+1899,Nisha Gupta,Data Science,7,8,9,5,7,6,1,3,Yes
+1900,Naveen Sharma,QA,3,8,10,8,8,6,2,3,Yes
+1901,Kiran Verma,AI,5,5,7,10,5,8,5,1,Yes
+1902,Varun Gupta,Full Stack,7,3,6,4,7,3,9,7,No
+1903,Meghana Babu,Data Science,1,1,2,7,5,8,3,2,Yes
+1904,Varun Naidu,Data Science,7,3,8,10,3,1,5,2,No
+1905,Arjun Sharma,Data Science,10,5,1,2,5,6,6,0,Yes
+1906,Sai Gupta,Frontend,6,10,6,4,7,6,4,3,No
+1907,Vijay Gupta,QA,8,5,3,8,4,2,7,4,Yes
+1908,Varun Verma,Full Stack,9,7,3,1,6,9,5,5,Yes
+1909,Arjun Sharma,Frontend,8,5,1,6,1,6,8,1,Yes
+1910,Meghana Naidu,Full Stack,7,8,6,8,10,8,8,5,Yes
+1911,Kiran Singh,DevOps,1,2,7,6,7,10,10,0,Yes
+1912,Rohit Babu,Data Science,10,4,6,7,1,8,7,9,Yes
+1913,Sandeep Kumar,Backend,10,8,8,9,6,8,8,6,No
+1914,Akhil Kumar,Backend,1,7,10,10,10,6,5,9,Yes
+1915,Varun Naidu,Data Science,5,4,1,5,1,9,2,10,Yes
+1916,Pooja Naidu,DevOps,7,8,4,6,7,5,6,5,Yes
+1917,Kiran Sharma,Full Stack,2,9,9,9,5,3,7,7,Yes
+1918,Nisha Reddy,QA,3,1,6,10,5,3,1,8,Yes
+1919,Nisha Gupta,Cloud,4,7,4,1,10,2,9,9,Yes
+1920,Sandeep Singh,AI,9,7,10,10,7,6,4,6,Yes
+1921,Rahul Gupta,Full Stack,7,10,3,8,4,5,4,4,Yes
+1922,Anjali Rao,Frontend,6,9,3,8,5,2,6,1,Yes
+1923,Varun Babu,Full Stack,5,1,7,10,8,2,3,0,Yes
+1924,Deepa Reddy,Frontend,3,2,3,7,7,1,2,5,No
+1925,Priya Naidu,Cloud,9,9,8,7,5,7,10,10,Yes
+1926,Varun Verma,Cloud,7,7,4,2,6,4,8,3,Yes
+1927,Meghana Gupta,Backend,2,10,8,4,4,4,8,3,Yes
+1928,Deepa Rao,DevOps,8,4,8,8,2,7,9,3,Yes
+1929,Rohit Babu,QA,10,1,4,9,7,8,5,7,Yes
+1930,Naveen Sharma,Backend,8,6,2,9,2,2,10,1,No
+1931,Harsha Naidu,DevOps,2,10,6,4,9,10,2,7,No
+1932,Anjali Rao,QA,9,1,9,10,1,4,4,7,No
+1933,Sai Reddy,Data Science,4,10,10,1,2,6,3,10,Yes
+1934,Akhil Sharma,Data Science,3,3,9,6,8,6,8,8,Yes
+1935,Divya Rao,Cloud,2,1,1,3,7,3,8,2,Yes
+1936,Divya Verma,Data Science,2,3,8,3,10,9,2,5,No
+1937,Vijay Sharma,QA,3,7,1,5,2,1,5,3,Yes
+1938,Sneha Rao,Backend,6,4,2,7,9,2,6,4,Yes
+1939,Arjun Singh,Frontend,10,1,5,2,3,10,1,4,Yes
+1940,Vijay Reddy,Cloud,9,5,2,7,9,2,8,10,No
+1941,Pooja Kumar,Backend,2,7,2,5,9,2,6,6,Yes
+1942,Vijay Sharma,Full Stack,7,10,9,6,10,6,1,0,No
+1943,Rohit Sharma,Full Stack,5,3,9,2,6,3,2,4,No
+1944,Naveen Rao,DevOps,8,10,9,8,1,5,8,9,No
+1945,Rohit Patel,AI,4,1,7,2,3,6,3,6,Yes
+1946,Pooja Reddy,QA,9,9,2,10,2,10,1,1,Yes
+1947,Varun Patel,QA,2,3,3,5,8,9,7,10,Yes
+1948,Varun Singh,Full Stack,6,2,3,8,3,9,8,8,Yes
+1949,Priya Patel,DevOps,2,3,9,4,4,9,9,6,Yes
+1950,Sneha Gupta,QA,7,10,4,6,7,1,10,7,Yes
+1951,Vijay Sharma,Data Science,10,8,5,7,8,8,1,6,Yes
+1952,Pooja Verma,Backend,6,3,2,5,6,6,9,8,Yes
+1953,Deepa Gupta,AI,10,3,8,3,7,1,10,0,Yes
+1954,Nisha Singh,Full Stack,9,9,10,5,2,1,6,1,Yes
+1955,Deepa Verma,Data Science,3,8,5,3,3,6,10,0,Yes
+1956,Meghana Naidu,Data Science,9,2,10,7,6,7,10,7,Yes
+1957,Arjun Gupta,Full Stack,10,1,4,3,5,6,10,1,No
+1958,Varun Rao,QA,6,10,5,7,3,3,4,6,Yes
+1959,Arjun Kumar,Full Stack,5,1,1,10,10,8,7,10,Yes
+1960,Sandeep Reddy,QA,6,1,3,9,6,3,2,9,Yes
+1961,Varun Naidu,Data Science,10,4,7,6,8,7,5,5,No
+1962,Sandeep Rao,Data Science,5,10,2,10,1,7,7,9,Yes
+1963,Keerthi Naidu,Data Science,10,2,1,6,5,4,3,1,Yes
+1964,Akhil Sharma,Backend,7,4,10,1,3,1,10,4,Yes
+1965,Nisha Naidu,DevOps,3,7,10,3,5,6,8,8,Yes
+1966,Vijay Rao,Full Stack,1,3,6,10,1,4,7,7,Yes
+1967,Varun Reddy,Full Stack,3,2,5,4,2,9,9,3,Yes
+1968,Kiran Verma,AI,6,4,2,10,6,7,8,5,Yes
+1969,Meghana Patel,Frontend,3,7,6,8,9,8,2,10,Yes
+1970,Harsha Reddy,Frontend,8,3,7,5,9,7,8,6,Yes
+1971,Sai Verma,Full Stack,5,8,8,8,8,1,4,0,Yes
+1972,Keerthi Rao,AI,5,7,10,9,8,1,1,2,Yes
+1973,Meghana Rao,DevOps,8,5,8,3,8,2,1,6,Yes
+1974,Akhil Sharma,Frontend,1,6,8,6,2,2,10,1,Yes
+1975,Nisha Babu,Cloud,2,8,7,2,8,5,2,3,Yes
+1976,Rohit Singh,DevOps,2,1,3,2,4,7,6,4,Yes
+1977,Varun Verma,DevOps,7,6,6,4,10,8,6,2,Yes
+1978,Varun Babu,Cloud,3,7,9,8,5,6,9,2,Yes
+1979,Deepa Patel,Data Science,4,4,10,7,10,3,3,1,No
+1980,Priya Rao,DevOps,4,9,6,6,9,2,1,6,Yes
+1981,Rahul Singh,DevOps,10,9,5,1,6,4,6,9,Yes
+1982,Vijay Kumar,AI,8,7,5,7,10,10,6,4,Yes
+1983,Pooja Singh,AI,2,3,1,8,8,8,8,4,Yes
+1984,Anjali Sharma,QA,1,8,6,8,1,10,9,3,Yes
+1985,Rohit Patel,DevOps,2,5,2,7,5,4,4,0,Yes
+1986,Nisha Rao,QA,3,1,10,1,8,10,9,6,Yes
+1987,Sai Babu,Data Science,6,6,8,8,10,3,2,7,Yes
+1988,Rahul Kumar,DevOps,7,8,3,9,8,9,7,5,Yes
+1989,Sneha Kumar,AI,9,5,2,9,1,6,3,8,Yes
+1990,Anjali Patel,DevOps,8,2,8,2,3,6,6,3,Yes
+1991,Anjali Gupta,QA,4,4,8,2,4,2,3,3,Yes
+1992,Meghana Reddy,Full Stack,5,9,7,1,7,9,4,4,Yes
+1993,Keerthi Babu,Data Science,8,6,7,1,3,5,9,6,Yes
+1994,Harsha Kumar,QA,7,5,5,7,4,4,5,6,No
+1995,Akhil Rao,Frontend,9,7,6,8,4,6,6,4,Yes
+1996,Rahul Naidu,Backend,5,9,7,4,2,7,7,5,Yes
+1997,Sneha Babu,QA,2,10,7,5,4,3,9,6,Yes
+1998,Arjun Rao,QA,2,5,9,9,1,6,3,10,Yes
+1999,Deepa Babu,DevOps,10,10,7,4,3,6,6,7,Yes
+2000,Rahul Naidu,QA,9,8,4,1,2,9,3,9,Yes
